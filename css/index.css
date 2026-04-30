@@ -90,3 +90,48 @@ footer {
     color: black;
     text-transform: uppercase;
 }
+.nuevo-div {
+    width: fit-content;
+    background-color: red;
+}
+
+.content-dados {
+    display: flex;
+    gap: 20px;
+}
+
+
+.container-blanco {
+    background-color: white;
+}
+
+.container-imagenes {
+    display: block;
+    padding: 20px;
+}
+
+.container-estrellas {
+    display: flex;
+    gap: 5px;
+}
+
+.img-estrella {
+    width: 20px;
+    border: 3px solid black;
+}
+
+.container-blanco {
+    background-color: white;
+}
+
+.container-pokemon {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-bottom: 20px;
+}
+
+.pokemon-image {
+        border: 3px solid black;
+    margin: 0 auto;
+}
